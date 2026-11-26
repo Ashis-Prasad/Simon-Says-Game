@@ -1,0 +1,47 @@
+*{
+    text-align:center;
+    font-family: "DynaPuff", system-ui;
+}
+#outerbox{
+    display:flex;
+    justify-content: center;
+}
+h1{
+    color:#00b5ff;
+    text-shadow: 0px 0px 8px #ffed00;
+}
+h2{
+    color:#b300ff;
+}
+.box{
+    height:200px;
+    width:200px;
+    border-radius:20%;
+    border:10px solid black;
+    margin:1rem;
+    box-shadow: 0px 12px 3px rgb(146, 145, 145);
+}
+
+.red{
+    background-color: rgb(244, 67, 54);
+}
+.green{
+    background-color: rgb(76, 175, 80);
+}
+.blue{
+    background-color: rgb(33, 150, 243);
+}
+.yellow{
+    background-color: rgb(255, 193, 7);
+}
+.flash{
+    background-color: white;
+}
+.wrong_ans_flash{
+    background-color: red;
+}
+.box:active{
+    box-shadow: 0 10px 15px #b300ff;
+    transform: translateY(4px);
+    transition: 0ms;
+}
